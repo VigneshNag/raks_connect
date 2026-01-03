@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "353835511742",
+    "project_id": "connectedschool-40831",
+    "storage_bucket": "connectedschool-40831.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353835511742:android:dbf5848b8fddcf364b13ef",
+        "android_client_info": {
+          "package_name": "com.raks.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5ZR1eXJDb5fOuQiOSJiLCkbfOiSULvcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353835511742:android:0a092c07197579fb4b13ef",
+        "android_client_info": {
+          "package_name": "com.raksconnect.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5ZR1eXJDb5fOuQiOSJiLCkbfOiSULvcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
